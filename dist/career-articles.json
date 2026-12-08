@@ -36,6 +36,19 @@
       "audience": "Sinh viên · Học sinh có trải nghiệm học tập hoặc hoạt động nhóm",
       "theme": "Phát triển năng lực",
       "updated": "2026-11-16"
+    },
+    {
+      "id": "viec-lam-tuong-lai-wef",
+      "title": "Việc làm tương lai theo báo cáo WEF",
+      "path": "/goc-nghe-nghiep/viec-lam-tuong-lai-wef/",
+      "teaser": "Đọc những con số chính của báo cáo Future of Jobs 2027 về bằng cấp, kỹ năng, nghề tăng và giảm, rồi đối chiếu với nghề bạn quan tâm.",
+      "edited": "2026-12-08",
+      "published": null,
+      "question": "Thị trường lao động đang thay đổi ra sao, và điều đó nói gì với việc chọn nghề, chọn ngành của bạn?",
+      "audience": "Học sinh · Phụ huynh · Sinh viên",
+      "theme": "Hiểu nghề",
+      "updated": "2026-12-08",
+      "source": "WEF, Future of Jobs Report 2027 (12/2026)"
     }
   ]
 }
