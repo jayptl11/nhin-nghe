@@ -1,4 +1,4 @@
-# Sơ đồ 19 trang nội dung
+# Sơ đồ 20 trang nội dung
 
 | Đường dẫn | Tiêu đề |
 |---|---|
@@ -6,6 +6,7 @@
 | /goc-nghe-nghiep/ | Góc nghề nghiệp — Nhìn Nghề |
 | /goc-nghe-nghiep/minh-chung-tien-bo/ | Tạo minh chứng cho sự tiến bộ — Nhìn Nghề |
 | /goc-nghe-nghiep/nhin-nghe-tu-cong-viec/ | Nhìn nghề từ công việc thực tế — Nhìn Nghề |
+| /goc-nghe-nghiep/viec-lam-tuong-lai-wef/ | Việc làm tương lai theo báo cáo WEF — Nhìn Nghề |
 | /hoat-dong/chia-se-nghe-nghiep/ | Chia sẻ & Khám phá nghề — Nhìn Nghề |
 | /hoat-dong/chia-se-nghe-nghiep/lop-10-11-thang-1-2027/ | Khám phá nghề sớm, chuẩn bị từng bước — Nhìn Nghề |
 | /hoat-dong/chia-se-nghe-nghiep/lop-12-thang-12-2026/ | Hiểu nghề để cân nhắc ngành học — Nhìn Nghề |
