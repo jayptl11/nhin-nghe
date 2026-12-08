@@ -42,8 +42,8 @@
         "Đọc cách tìm hiểu công việc"
       ],
       "seriesId": "chia-se-kham-pha-nghe",
-      "status": "open",
-      "statusLabel": "Đã có lịch · Đang nhận đăng ký",
+      "status": "completed",
+      "statusLabel": "Đã diễn ra ngày 6/12/2026",
       "scheduleConfirmed": true,
       "startsAt": "2026-12-06T19:30:00+07:00",
       "endsAt": "2026-12-06T21:00:00+07:00",
@@ -59,17 +59,17 @@
         "label": "Miễn phí"
       },
       "registration": {
-        "enabled": true,
-        "url": "https://docs.google.com/forms/d/e/1FAIpQLScrAZ5EfVkTC8PvUz0m3MjvwGXw5xZFhnd1yHcVsa0Xmv78WA/viewform",
+        "enabled": false,
+        "url": null,
         "opensAt": "2026-11-23",
-        "closesAt": null,
+        "closesAt": "2026-12-06",
         "capacity": 100,
         "confirmationMethod": "Link phòng gửi qua Zalo hoặc email trước buổi"
       },
       "publicationScope": "public",
       "resources": [],
       "recap": null,
-      "lastEditorialDate": "2026-11-24",
+      "lastEditorialDate": "2026-12-09",
       "doorsOpen": "19:15",
       "gift": "Bộ công cụ chọn ngành cho gia đình lớp 12, gửi sau buổi",
       "recording": "Không ghi hình khuôn mặt người tham dự"

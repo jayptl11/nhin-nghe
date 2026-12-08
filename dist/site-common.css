@@ -28,3 +28,6 @@ html{scroll-padding-top:0}body{padding-bottom:0}.review-bar{position:static;disp
 .home-next-event .event-cta{margin-top:10px}
 @media(max-width:640px){.announce-bar{font-size:13px}.announce-lead{display:none}.announce-inner{gap:6px 12px;justify-content:flex-start;text-align:left}.home-next-event strong{font-size:19px}}
 @media print{.announce-bar,.home-next-event{display:none!important}}
+
+/* 08/12/2026: buổi 6/12 đã diễn ra */
+.event-state.is-done{color:#3d5361;background:#eef2f4;border-color:#d3dde2}

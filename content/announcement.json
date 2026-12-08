@@ -1,6 +1,6 @@
 {
   "_ghi_chu": "Thông báo sự kiện đầu trang + khung ở Trang chủ + đường dẫn ngắn /dang-ky/. Đổi nội dung rồi chạy: python3 scripts/set-announcement.py. Đặt enabled=false để gỡ.",
-  "enabled": true,
+  "enabled": false,
   "dateShort": "CN 6/12 · 19:30",
   "dateLong": "Chủ nhật 6/12/2026 · 19:30–21:00",
   "label": "BUỔI CHIA SẺ MIỄN PHÍ · TRỰC TUYẾN",
