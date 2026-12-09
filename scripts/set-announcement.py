@@ -29,6 +29,7 @@ for p in sorted(D.rglob('index.html')):
     rel = p.relative_to(D).as_posix()
     if rel in skip_pages: continue
     t = p.read_text(encoding='utf-8'); o = t
+    if 'http-equiv="refresh"' in t: continue
     if '<!--announce-->' in t:
         t = re.sub(r'<!--announce-->.*?<!--/announce-->', lambda m: bar, t, flags=re.S)
     else:
