@@ -29,6 +29,7 @@ for p in sorted(D.rglob('index.html')):
     rel = p.relative_to(D).as_posix()
     if rel in skip_pages: continue
     t = p.read_text(encoding='utf-8'); o = t
+    if 'http-equiv="refresh"' in t: continue
     if '<!--announce-->' in t:
         t = re.sub(r'<!--announce-->.*?<!--/announce-->', lambda m: bar, t, flags=re.S)
     else:
@@ -45,5 +46,6 @@ for p in sorted(D.rglob('index.html')):
 # đường dẫn ngắn /dang-ky/
 target = '../' + c['detailPath'].strip('/') + '/#tham-gia' if on else '../hoat-dong/chia-se-nghe-nghiep/'
 dk = D / 'dang-ky'; dk.mkdir(exist_ok=True)
-(dk / 'index.html').write_text(f'<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>Đăng ký buổi chia sẻ | Nhìn Nghề</title><meta http-equiv="refresh" content="0; url={e(target)}"><link rel="canonical" href="{e(target)}"></head><body><p>Đang chuyển tới trang đăng ký… <a href="{e(target)}">Bấm vào đây nếu trang không tự chuyển</a>.</p></body></html>\n', encoding='utf-8')
+ttl, msg = ('Đăng ký buổi chia sẻ', 'Đang chuyển tới trang đăng ký…') if on else ('Chia sẻ & Khám phá nghề', 'Đang chuyển tới trang các buổi chia sẻ…')
+(dk / 'index.html').write_text(f'<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>{e(ttl)} | Nhìn Nghề</title><meta http-equiv="refresh" content="0; url={e(target)}"><link rel="canonical" href="{e(target)}"></head><body><p>{e(msg)} <a href="{e(target)}">Bấm vào đây nếu trang không tự chuyển</a>.</p></body></html>\n', encoding='utf-8')
 print(f'Đã cập nhật {n} trang; /dang-ky/ → {target}')
