@@ -44,3 +44,6 @@ html{scroll-padding-top:0}body{padding-bottom:0}.review-bar{position:static;disp
 .school-deep-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
 .school-deep-grid h3{font-size:20px;margin:6px 0 4px}
 @media(max-width:760px){.school-hero-links .btn{width:100%}.school-deep{padding:22px 16px}.school-deep-stats,.school-deep-grid{grid-template-columns:1fr}}
+/* 09/12/2026: chuỗi bài 7 khối nghề từ fanpage */
+.khoi-series-list{margin:14px 0 0;padding:0;list-style:none;display:grid;gap:10px}
+.khoi-series-list li{font-size:15px}
